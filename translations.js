@@ -184,7 +184,7 @@ const SITE_COPY = {
     en: 'Joey’s Butter Chicken Curry Murgh Makhani'
   },
   item2Desc: {
-    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.',
+    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de pollo marinada en especias.',
     cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.',
     en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.'
   },

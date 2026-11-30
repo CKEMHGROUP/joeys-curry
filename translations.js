@@ -53,9 +53,9 @@ const SITE_COPY = {
     en: 'THE BEST CURRY IN BARCELONA, STRAIGHT TO YOUR DOOR!'
   },
   heroSub: {
-    es: 'Base de lentejas o garbanzos a fuego lento • Naan caliente • Cilantro fresco, lima y yogur griego',
-    cat: 'Base de llenties o cigrons a foc lent • Naan calent • Coriandre fresc, llima i iogurt grec',
-    en: 'Slow-simmered Lentil or Chickpea base • Warm naan • Fresh cilantro, lime & Greek yogurt'
+    es: 'Base de lentejas y garbanzos a fuego lento • Naan caliente • Cilantro fresco, lima y yogur griego',
+    cat: 'Base de llenties i cigrons a foc lent • Naan calent • Coriandre fresc, llima i iogurt grec',
+    en: 'Slow-simmered Lentil & Chickpea base • Warm naan • Fresh cilantro, lime & Greek yogurt'
   },
   heroCta: {
     es: 'PEDIR POR WHATSAPP DESDE €5.00 →',
@@ -65,9 +65,9 @@ const SITE_COPY = {
 
   // === 3-STEP HOW ORDERING WORKS ===
   how1Title: {
-    es: '1. Elige tu Bol & Envía por WhatsApp',
-    cat: '1. Tria el teu Bol & Envia per WhatsApp',
-    en: '1. Build Your Bowl & Send via WhatsApp'
+    es: '1. Elige tu curry & Envía por WhatsApp',
+    cat: '1. Tria el teu curri & Envia per WhatsApp',
+    en: '1. Choose Your curry & Send via WhatsApp'
   },
   how1Desc: {
     es: 'Arma tu pedido aquí y envíalo con 1 clic a nuestro WhatsApp Business oficial.',
@@ -112,8 +112,8 @@ const SITE_COPY = {
     en: 'Toasted Spices & Craft Base'
   },
   step1Desc: {
-    es: 'Sin grasas pesadas. Cocinamos lentejas o garbanzos seleccionados con especias aromáticas frescas en solo 15 minutos.',
-    cat: 'Sense greixos pesats. Cuinem llenties o cigrons seleccionats amb espècies aromàtiques fresques en només 15 minuts.',
+    es: 'Sin grasas pesadas. Cocinamos lentejas y garbanzos seleccionados con especias aromáticas frescas en solo 15 minutos.',
+    cat: 'Sense greixos pesats. Cuinem llenties i cigrons seleccionats amb espècies aromàtiques fresques en només 15 minuts.',
     en: 'Zero heavy grease. We simmer hearty lentils or chickpeas with vibrant aromatics in just 15 minutes.'
   },
   step2Title: {
@@ -164,14 +164,14 @@ const SITE_COPY = {
     en: '100% Veggie • €5.00 Base'
   },
   item1Name: {
-    es: 'Joey’s Veggie Lentil or Chickpea Curry',
-    cat: 'Joey’s Veggie Lentil or Chickpea Curry',
-    en: 'Joey’s Veggie Lentil or Chickpea Curry'
+    es: 'Joey’s Veggie Lentejas & Garbanzos Curry',
+    cat: 'Joey’s Veggie Llenties & Cigrons Curry',
+    en: 'Joey’s Veggie Lentil & Chickpea Curry'
   },
   item1Desc: {
-    es: 'Nuestra receta estrella (200g) de lentejas o garbanzos cocinados a fuego lento en salsa masala vibrante y especias tostadas.',
-    cat: 'La nostra recepta estrella (200g) de llenties o cigrons cuinats a foc lent en salsa masala vibrant i espècies torrades.',
-    en: 'Our signature 200g slow-simmered lentil or chickpea curry in a punchy, aromatic tomato-masala sauce.'
+    es: 'Nuestra receta estrella (200g) de lentejas y garbanzos cocinados a fuego lento en salsa masala vibrante y especias tostadas.',
+    cat: 'La nostra recepta estrella (200g) de llenties i cigrons cuinats a foc lent en salsa masala vibrant i espècies torrades.',
+    en: 'Our signature 200g slow-simmered lentils and chickpeas curry in a punchy, aromatic tomato-masala sauce.'
   },
   tagChicken: {
     es: 'Top Ventas • Pollo Tierno',
@@ -179,29 +179,29 @@ const SITE_COPY = {
     en: 'Best Seller • Tender Chicken'
   },
   item2Name: {
-    es: 'Joey’s Pukka Chicken Curry',
-    cat: 'Joey’s Pukka Chicken Curry',
-    en: 'Joey’s Pukka Chicken Curry'
+    es: 'Joey’s Butter Chicken Curry',
+    cat: 'Joey’s Butter Chicken Curry',
+    en: 'Joey’s Butter Chicken Curry'
   },
   item2Desc: {
-    es: 'Nuestra base cremosa de lentejas o garbanzos con dados jugosos de pechuga de pollo marinada en especias.',
-    cat: 'La nostra base cremosa de llenties o cigrons amb daus sucosos de pit de pollastre marinat amb espècies.',
-    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken breast pieces.'
+    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.',
+    cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.',
+    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.'
   },
   tagBeef: {
-    es: 'Slow-Cooked • Ternera',
-    cat: 'Slow-Cooked • Vedella',
-    en: 'Slow-Cooked • Tender Beef'
+    es: 'Joey’s Curry Estrella • Chuletas de cerdo',
+    cat: 'Joey’s Curri Estrella • Costelles de porc',
+    en: 'Joey’s Star curry • Tender pork chops'
   },
   item3Name: {
-    es: 'Joey’s Slow-Cooked Beef Curry',
-    cat: 'Joey’s Slow-Cooked Beef Curry',
-    en: 'Joey’s Slow-Cooked Beef Curry'
+    es: 'Joey’s Slow-Cooked Chaap Masala Curry',
+    cat: 'Joey’s Slow-Cooked Chaap Masala Curry',
+    en: 'Joey’s Slow-Cooked Chaap Masala Curry'
   },
   item3Desc: {
-    es: 'Ternera melosa cocinada lentamente sobre nuestra base de lentejas o garbanzos con toque cítrico y aromático.',
-    cat: 'Vedella melosa cuinada lentament sobre la nostra base de llenties o cigrons amb toc cítric i aromàtic.',
-    en: 'Melt-in-your-mouth slow-cooked beef over our signature lentil or chickpea base with bright citrus notes.'
+    es: 'Chuletas de cerdo melosas cocinadas lentamente sobre nuestra base de lentejas y garbanzos con toque cítrico y aromático.',
+    cat: 'Costelles de porc melosas cuinadas lentament sobre la nostra base de llenties i cigrons amb toc cítric i aromàtic.',
+    en: 'Melt-in-your-mouth slow-cooked pork chops over our signature lentils and chickpeas base with bright citrus notes.'
   },
   garnishText: {
     es: '✓ Incluye: Pan Naan encima, Yogur Griego, Cilantro fresco y Lima',
@@ -416,19 +416,19 @@ const SITE_COPY = {
 // === CART ITEM LABELS ===
 const ITEM_LABELS = {
   veggie: {
-    es: 'Veggie Lentil or Chickpea Curry',
-    cat: 'Veggie Lentil or Chickpea Curry',
-    en: 'Veggie Lentil or Chickpea Curry'
+    es: 'Veggie Lentejas & garbanzos Curry',
+    cat: 'Llenties & cigrons Curry',
+    en: 'Veggie lentils & chickpeas Curry'
   },
   chicken: {
-    es: 'Pukka Chicken Curry',
-    cat: 'Pukka Chicken Curry',
-    en: 'Pukka Chicken Curry'
+    es: 'Butter Chicken Curry',
+    cat: 'Butter Chicken Curry',
+    en: 'Butter Chicken Curry'
   },
   beef: {
-    es: 'Slow-Cooked Beef Curry',
-    cat: 'Slow-Cooked Beef Curry',
-    en: 'Slow-Cooked Beef Curry'
+    es: 'Slow-Cooked Chaap Masala Curry',
+    cat: 'Slow-Cooked Chaap Masala Curry',
+    en: 'Slow-Cooked Chaap Masala Curry'
   },
   rice: {
     es: 'Arroz Jazmín',

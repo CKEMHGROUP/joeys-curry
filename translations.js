@@ -179,9 +179,9 @@ const SITE_COPY = {
     en: 'Best Seller • Tender Chicken'
   },
   item2Name: {
-    es: 'Joey’s Butter Chicken Curry',
-    cat: 'Joey’s Butter Chicken Curry',
-    en: 'Joey’s Butter Chicken Curry'
+    es: 'Joey’s Butter Chicken Curry Murgh Makhani',
+    cat: 'Joey’s Butter Chicken Curry Murgh Makhani',
+    en: 'Joey’s Butter Chicken Curry Murgh Makhani'
   },
   item2Desc: {
     es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.La salsa es conocida mundialmente por su textura cremosa y rica.',

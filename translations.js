@@ -149,9 +149,9 @@ const SITE_COPY = {
 
   // === MENU ===
   menuBadge: {
-    es: 'Menú Oficial • 200g Curry',
-    cat: 'Menú Oficial • 200g Curri',
-    en: 'Official Menu • 200g Curry'
+    es: 'Menú Oficial • Curry',
+    cat: 'Menú Oficial • Curri',
+    en: 'Official Menu • Curry'
   },
   menuTitle: {
     es: 'ELIGE TU CURRY-2-GO',
@@ -169,9 +169,9 @@ const SITE_COPY = {
     en: 'Joey’s Veggie Lentil & Chickpea Curry'
   },
   item1Desc: {
-    es: 'Nuestra receta estrella (200g) de lentejas y garbanzos cocinados a fuego lento en salsa masala vibrante y especias tostadas.',
-    cat: 'La nostra recepta estrella (200g) de llenties i cigrons cuinats a foc lent en salsa masala vibrant i espècies torrades.',
-    en: 'Our signature 200g slow-simmered lentils and chickpeas curry in a punchy, aromatic tomato-masala sauce.'
+    es: 'Nuestra receta base veggie de lentejas y garbanzos cocinados a fuego lento en salsa masala vibrante y especias tostadas.',
+    cat: 'La nostra recepta base veggie de llenties i cigrons cuinats a foc lent en salsa masala vibrant i espècies torrades.',
+    en: 'Our pure veggie based slow-simmered lentils and chickpeas curry in a punchy, aromatic tomato-masala sauce.'
   },
   tagChicken: {
     es: 'Top Ventas • Pollo Tierno',
@@ -184,9 +184,9 @@ const SITE_COPY = {
     en: 'Joey’s Butter Chicken Curry'
   },
   item2Desc: {
-    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.',
-    cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.',
-    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.'
+    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.La salsa es conocida mundialmente por su textura cremosa y rica.',
+    cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.La salsa és coneguda arreu del món per la seva textura cremosa i rica',
+    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.The gravy is known for its creamy, rich texture'
   },
   tagBeef: {
     es: 'Joey’s Curry Estrella • Chuletas de cerdo',

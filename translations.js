@@ -184,9 +184,9 @@ const SITE_COPY = {
     en: 'Joey’s Butter Chicken Curry Murgh Makhani'
   },
   item2Desc: {
-    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.La salsa es conocida mundialmente por su textura cremosa y rica.',
-    cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.La salsa és coneguda arreu del món per la seva textura cremosa i rica',
-    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.The gravy is known for its creamy, rich texture'
+    es: 'Nuestra base cremosa de lentejas y garbanzos con dados jugosos de de pollo marinada en especias.',
+    cat: 'La nostra base cremosa de llenties i cigrons amb daus sucosos de pollastre marinat amb espècies.',
+    en: 'Our rich lentil or chickpea base loaded with juicy spice-marinated chicken pieces.'
   },
   tagBeef: {
     es: 'Joey’s Curry Estrella • Chuletas de cerdo',
